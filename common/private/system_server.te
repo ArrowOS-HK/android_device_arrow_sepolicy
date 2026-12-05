@@ -13,3 +13,6 @@ add_service(system_server, app_lock_service);
 
 # Use HALs
 hal_client_domain(system_server, hal_lineage_powershare)
+
+# LMO Freeform
+add_service(system_server, lmo_freeform_service);
